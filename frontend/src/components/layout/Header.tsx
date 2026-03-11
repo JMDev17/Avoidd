@@ -1,11 +1,28 @@
-import { Bell, Search } from 'lucide-react';
+import { Bell, Search, Menu } from 'lucide-react';
 
-export function Header() {
+interface HeaderProps {
+  onMenuClick: () => void;
+}
+
+export function Header({ onMenuClick }: HeaderProps) {
   return (
-    <header className="h-20 bg-background/80 backdrop-blur-md border-b border-border flex items-center justify-between px-8 sticky top-0 z-30">
+    <header className="h-16 md:h-20 bg-background/80 backdrop-blur-md border-b border-border flex items-center justify-between px-4 md:px-8 sticky top-0 z-30">
 
-      <div className="flex items-center gap-4 flex-1">
-        <div className="relative group w-full max-w-md hidden md:block">
+      {/* Mobile Menu Button */}
+      <button
+        onClick={onMenuClick}
+        className="md:hidden p-2 text-textMuted hover:text-textMain transition-colors"
+      >
+        <Menu className="w-6 h-6" />
+      </button>
+
+      {/* Logo Mobile */}
+      <h1 className="text-lg font-heading font-bold text-textMain md:hidden">
+        Charme<span className="text-accent">Chave</span>
+      </h1>
+
+      <div className="hidden md:flex items-center gap-4 flex-1">
+        <div className="relative group w-full max-w-md">
           <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-textMuted transition-colors group-focus-within:text-accent" />
           <input
             type="text"
@@ -15,8 +32,8 @@ export function Header() {
         </div>
       </div>
 
-      <div className="flex items-center gap-6">
-        <div className="hidden md:flex flex-col items-end">
+      <div className="flex items-center gap-3 md:gap-6">
+        <div className="hidden lg:flex flex-col items-end">
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
             <span className="text-xs font-mono font-medium text-textMain uppercase tracking-wider">Sistema Operacional</span>
