@@ -49,15 +49,15 @@ export function AppLayout() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-background text-textMain font-sans flex" ref={containerRef}>
+    <div className="min-h-screen bg-background text-textMain font-sans w-full" ref={containerRef}>
       <div className="noise-overlay"></div>
 
       <Sidebar isOpen={isSidebarOpen} onClose={() => setIsSidebarOpen(false)} />
 
-      <div className="flex-1 md:ml-64 flex flex-col min-h-screen">
+      <div className="w-full md:ml-64 min-h-screen flex flex-col">
         <Header onMenuClick={() => setIsSidebarOpen(true)} />
 
-        <main className="flex-1 px-4 py-6 md:px-8 md:py-8 lg:px-12 lg:py-10">
+        <main className="flex-1 w-full px-4 py-6 md:px-8 md:py-8 lg:px-12 lg:py-10 overflow-x-hidden">
           <Outlet />
         </main>
       </div>
