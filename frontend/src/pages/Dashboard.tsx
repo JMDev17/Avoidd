@@ -1,11 +1,10 @@
-import React, { useEffect, useRef } from 'react';
+import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import {
   TrendingUp,
   Users,
   CalendarClock,
   AlertCircle,
-  Clock,
   ChevronRight,
   ArrowUpRight,
   Package,

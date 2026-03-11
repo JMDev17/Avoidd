@@ -1,21 +1,17 @@
-import React, { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import gsap from 'gsap';
-import { 
-  CalendarClock, 
-  Users, 
-  AlertCircle, 
-  Link as LinkIcon, 
+import {
+  CalendarClock,
+  Users,
+  AlertCircle,
+  Link as LinkIcon,
   History,
   Filter,
   Plus,
   ChevronLeft,
   ChevronRight,
-  Clock,
-  Search,
-  Copy,
   CheckCircle2,
-  XCircle,
-  TrendingDown
+  XCircle
 } from 'lucide-react';
 import { clsx } from 'clsx';
 import { twMerge } from 'tailwind-merge';

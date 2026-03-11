@@ -1,12 +1,12 @@
-import React, { useEffect, useRef } from 'react';
+import { useEffect, useRef } from 'react';
 import { NavLink } from 'react-router-dom';
 import gsap from 'gsap';
-import { 
-  LayoutDashboard, 
-  Calendar, 
-  Users, 
-  Settings, 
-  Activity, 
+import {
+  LayoutDashboard,
+  Calendar,
+  Users,
+  Settings,
+  Activity,
   CreditCard,
   Package,
   Scissors
@@ -44,7 +44,7 @@ export function Sidebar() {
   }, []);
 
   return (
-    <aside 
+    <aside
       className="fixed left-0 top-0 h-screen w-64 bg-background border-r border-border flex flex-col z-40"
       ref={containerRef}
     >
@@ -61,8 +61,8 @@ export function Sidebar() {
             to={item.path}
             className={({ isActive }) => cx(
               "menu-item flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all group",
-              isActive 
-                ? "bg-surface text-accent" 
+              isActive
+                ? "bg-surface text-accent"
                 : "text-textMuted hover:bg-surface/50 hover:text-textMain"
             )}
           >

@@ -1,22 +1,15 @@
-import React from 'react';
-import { Bell, Search, Zap } from 'lucide-react';
-import { clsx } from 'clsx';
-import { twMerge } from 'tailwind-merge';
-
-function cx(...args: (string | undefined | null | false)[]) {
-  return twMerge(clsx(args));
-}
+import { Bell, Search } from 'lucide-react';
 
 export function Header() {
   return (
     <header className="h-20 bg-background/80 backdrop-blur-md border-b border-border flex items-center justify-between px-8 sticky top-0 z-30">
-      
+
       <div className="flex items-center gap-4 flex-1">
         <div className="relative group w-full max-w-md hidden md:block">
           <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-textMuted transition-colors group-focus-within:text-accent" />
-          <input 
-            type="text" 
-            placeholder="Pesquisar cliente, agendamento..." 
+          <input
+            type="text"
+            placeholder="Pesquisar cliente, agendamento..."
             className="w-full bg-surface border border-border rounded-xl py-2 pl-10 pr-4 text-sm focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent/20 transition-all text-textMain placeholder-textMuted font-sans"
           />
         </div>
